@@ -1,0 +1,5 @@
+model,val_mae,val_rmse,val_rmsle,test_mae,test_rmse,test_rmsle
+XGBoost,11.9278,17.1539,0.0721,13.2941,19.1461,0.078
+RandomForest,12.2266,17.7454,0.0736,13.6183,19.8872,0.0804
+LinearRegression,14.1525,19.8458,0.0922,14.6217,20.4128,0.095
+NaiveBaseline,18.9612,27.0179,0.1114,20.3997,29.9112,0.1185
