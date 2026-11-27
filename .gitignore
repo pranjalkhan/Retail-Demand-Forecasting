@@ -1,0 +1,28 @@
+# Data & artifacts
+data/raw/*.csv
+data/processed/*.parquet
+data/processed/*.csv
+models/*.pkl
+models/*.json
+mlruns/
+mlflow.db
+reports/*.html
+reports/*.png
+reports/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

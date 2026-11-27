@@ -1,0 +1,26 @@
+services:
+  api:
+    build: .
+    container_name: retail-forecast-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./models:/app/models
+      - ./data:/app/data
+      - ./reports:/app/reports
+    command: uvicorn api.main:app --host 0.0.0.0 --port 8000
+
+  dashboard:
+    build: .
+    container_name: retail-forecast-dashboard
+    ports:
+      - "8501:8501"
+    environment:
+      - FORECAST_API_URL=http://api:8000
+    depends_on:
+      - api
+    volumes:
+      - ./models:/app/models
+      - ./data:/app/data
+      - ./reports:/app/reports
+    command: streamlit run dashboard/app.py --server.port 8501 --server.address 0.0.0.0
